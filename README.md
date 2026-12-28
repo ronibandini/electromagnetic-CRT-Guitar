@@ -1,6 +1,6 @@
 # 📺 Electromagnetic CRT Guitar
 
-**An experimental electronic instrument that turns a CRT television into an electromagnetic sound source.**
+**An experimental electronic instrument that turns a CRT television into an electromagnetic guitar.**
 
 Built with an Arduino Nano, analog sliders, potentiometers, a modified CRT television and an external inductive coil. The instrument uses electromagnetic induction to capture sound from the television and route it to a guitar amplifier.
 
@@ -18,8 +18,6 @@ Built with an Arduino Nano, analog sliders, potentiometers, a modified CRT telev
 | 3D-printed bending lever | Continuously raises pitch up to approximately two semitones |
 | Inductive coil | Captures electromagnetic variations near the CRT |
 | Guitar amplifier | Amplifies the captured signal |
-
-**A minor pentatonic:** A, C, D, E, G, with Eb as the blues passing note.
 
 ---
 
@@ -66,4 +64,4 @@ The easiest way to install it is using the [Arduino Web Flasher](https://arduino
 ---
 
 **Electromagnetic CRT Guitar**  
-An experimental instrument by **Roni Bandini**.
+An experimental instrument by **Roni Bandini**, inspired on Ei Wada and Electronicos Fantasticos!
