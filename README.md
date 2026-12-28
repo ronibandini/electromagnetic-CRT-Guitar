@@ -4,6 +4,8 @@
 
 Built with an Arduino Nano, analog sliders, potentiometers, a modified CRT television and an external inductive coil. The instrument uses electromagnetic induction to capture sound from the television and route it to a guitar amplifier.
 
+<img width="1392" height="1030" alt="EMCCRTGuitarFrontPicture" src="https://github.com/user-attachments/assets/af2b2407-b51a-48ca-94c7-6c88e1d38627" />
+
 ---
 
 ## 🎛️ Hardware & Controls
